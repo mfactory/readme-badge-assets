@@ -9,9 +9,9 @@ Satellite Workers requires current-main deployment-health verification of all se
 
 Result: **Fail**.
 
-- [Workflow run 46826488194](https://github.com/mfactory/mortgage-app/actions/runs/46826488194)
+- [Workflow run 46882607736](https://github.com/mfactory/mortgage-app/actions/runs/46882607736)
 - Tested commit: [aed11120c97fb8a9316db4d6bdfcb1ae561fa12d](https://github.com/mfactory/mortgage-app/commit/aed11120c97fb8a9316db4d6bdfcb1ae561fa12d)
-- Run updated at: 2026-12-02T06:42:11.000Z
+- Run updated at: 2026-12-02T12:36:44.000Z
 
 ## Monthly PDF Archive Smoke
 
