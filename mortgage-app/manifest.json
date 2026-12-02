@@ -131,13 +131,13 @@
       "id": "production-matrix-smoke",
       "label": "Monthly Production Matrix Smoke",
       "path": "badges/production-matrix-smoke.svg",
-      "sha256": "sha256:9afa69fdc01545664407a60e920efe8f6065497a84e9a25d1acfd7cdbc55d79b",
+      "sha256": "sha256:4d4eccd16fd6ae7b779f30a25fad152937f3a553b7f3dd74ad2362b5fda4c9de",
       "observation": {
-        "state": "pass",
+        "state": "fail",
         "run": {
-          "id": 41334683925,
+          "id": 46869547271,
           "sha": "aed11120c97fb8a9316db4d6bdfcb1ae561fa12d",
-          "updatedAt": "2026-11-01T18:08:00.000Z"
+          "updatedAt": "2026-12-02T11:18:05.000Z"
         }
       }
     },
@@ -162,6 +162,6 @@
   ],
   "evidence": {
     "path": "evidence.md",
-    "sha256": "sha256:4e5b067534feb6171ba712b6ad9576a0db9695903644d13979a257be3ecf513c"
+    "sha256": "sha256:280e0c98b79b466fa55f7fc42c73b9b50cb145e6b126322288fbc4fe490d4bba"
   }
 }
