@@ -117,13 +117,13 @@
       "id": "pdf-archive-smoke",
       "label": "Monthly PDF Archive Smoke",
       "path": "badges/pdf-archive-smoke.svg",
-      "sha256": "sha256:f4231e8c073c238f7c0cb2530f830fa33406f2ac606016059f2fd6927274bfbd",
+      "sha256": "sha256:35484f6d10263bdd8acfd3e3196ab700ab849b403249f35adf8222f578f6f495",
       "observation": {
-        "state": "pass",
+        "state": "fail",
         "run": {
-          "id": 41334222764,
+          "id": 46866737122,
           "sha": "aed11120c97fb8a9316db4d6bdfcb1ae561fa12d",
-          "updatedAt": "2026-11-01T18:01:36.000Z"
+          "updatedAt": "2026-12-02T11:01:25.000Z"
         }
       }
     },
@@ -162,6 +162,6 @@
   ],
   "evidence": {
     "path": "evidence.md",
-    "sha256": "sha256:216fa0b7d3acb27f1cb12c0b9d5fd2ecd3e44e9e4a11ce521996ec7c5aea15e6"
+    "sha256": "sha256:4e5b067534feb6171ba712b6ad9576a0db9695903644d13979a257be3ecf513c"
   }
 }
