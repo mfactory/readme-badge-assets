@@ -145,7 +145,7 @@
       "id": "production-submit-contract-smoke",
       "label": "Production Submit Contract Smoke",
       "path": "badges/production-submit-contract-smoke.svg",
-      "sha256": "sha256:e0cf1c158374947fdce5bc3ed97d3a8904723238ee65837e19a3a87ea2792fec"
+      "sha256": "sha256:429687b942eb0b4a23f9916755b9d247ca434918ab4e03bd0e708f0de8129e16"
     },
     {
       "id": "security-evidence",
