@@ -97,9 +97,9 @@
       "id": "satellite-workers",
       "label": "Satellite Workers",
       "path": "badges/satellite-workers.svg",
-      "sha256": "sha256:13abb63054bd01112d163addff4b42263abf7c554bc0674b0f393846ac6916d9",
+      "sha256": "sha256:7de0dfc71ab65a125aba08d839ee9c43f7f639d4128a75ebe260f4d39829cf30",
       "observation": {
-        "state": "unknown",
+        "state": "pass",
         "run": {
           "id": 47240868022,
           "sha": "aed11120c97fb8a9316db4d6bdfcb1ae561fa12d",
@@ -162,6 +162,6 @@
   ],
   "evidence": {
     "path": "evidence.md",
-    "sha256": "sha256:1d1e6125bb78b82a44a489f4e5a3372ad051ec50822c08df8b2bfbbbd6009b80"
+    "sha256": "sha256:29bd91d95fddb4b4f8e1cc1d2c33140a76d2ffc6f51fa9a77d2fa9abb56929fc"
   }
 }
