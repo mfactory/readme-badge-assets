@@ -101,9 +101,9 @@
       "observation": {
         "state": "pass",
         "run": {
-          "id": 47890201856,
+          "id": 47955656166,
           "sha": "aed11120c97fb8a9316db4d6bdfcb1ae561fa12d",
-          "updatedAt": "2026-12-07T18:26:31.000Z"
+          "updatedAt": "2026-12-08T00:41:38.000Z"
         }
       }
     },
@@ -162,6 +162,6 @@
   ],
   "evidence": {
     "path": "evidence.md",
-    "sha256": "sha256:51c24539ff390e631faf153ebf17bcae9563cd6ce2ffae7d943dc6e737d902ef"
+    "sha256": "sha256:39c0eb9a381d0f2f2d9be12d9626b71958cc7d61ed8a4c3fb7b382c4e2a2cec9"
   }
 }
