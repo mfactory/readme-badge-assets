@@ -1,13 +1,13 @@
 # Mortgage app badge evidence
 
-Badge source: [b86ba4e224a2581fca4d1c910b25a6f650387d73](https://github.com/mfactory/mortgage-app/commit/b86ba4e224a2581fca4d1c910b25a6f650387d73).
+Badge source: [5fdc4563e5b8d562c003452f4f3b032187521a04](https://github.com/mfactory/mortgage-app/commit/5fdc4563e5b8d562c003452f4f3b032187521a04).
 
 Monthly checks report the latest trusted run within 35 days. They do not certify later application commits.
 Satellite Workers requires current-main deployment-health verification of all seven active Worker versions.
 
 ## Satellite Workers
 
-Result: **Pass**.
+Result: **Stale**.
 
 - [Workflow run 48247191782](https://github.com/mfactory/mortgage-app/actions/runs/48247191782)
 - Tested commit: [b86ba4e224a2581fca4d1c910b25a6f650387d73](https://github.com/mfactory/mortgage-app/commit/b86ba4e224a2581fca4d1c910b25a6f650387d73)
