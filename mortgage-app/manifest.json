@@ -97,13 +97,13 @@
       "id": "satellite-workers",
       "label": "Satellite Workers",
       "path": "badges/satellite-workers.svg",
-      "sha256": "sha256:e3fd74b92a4c2570f9d9bd8113dd4a524f623dc2d02903551cbf12fee072ec7d",
+      "sha256": "sha256:525eb646109a33b66d6225123062bd194113c8054dbcfc23d11a1e9cc091dee0",
       "observation": {
-        "state": "pending",
+        "state": "fail",
         "run": {
           "id": 48245089487,
           "sha": "b86ba4e224a2581fca4d1c910b25a6f650387d73",
-          "updatedAt": "2026-12-09T06:36:39.000Z"
+          "updatedAt": "2026-12-09T06:37:26.000Z"
         }
       }
     },
@@ -111,7 +111,7 @@
       "id": "deployment-health",
       "label": "Deployment Health",
       "path": "badges/deployment-health.svg",
-      "sha256": "sha256:fd2ab3f77dbd4a1a9a3bc30f5184f324bba35b29182c8f28fa18012cfe4ee3b0"
+      "sha256": "sha256:f9cee40cbcc6c6a373ef5406270247517c45488f446c1bfe992de8eb03522bd4"
     },
     {
       "id": "pdf-archive-smoke",
@@ -162,6 +162,6 @@
   ],
   "evidence": {
     "path": "evidence.md",
-    "sha256": "sha256:d2ab4d45f6131b9d8d8235196753de7adc1439b48983e644433819d2d646976f"
+    "sha256": "sha256:b45362f33e27e79e3be66f5bb8db9ee7372d1de0b90f2788619144b0d60cbd22"
   }
 }
