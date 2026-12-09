@@ -117,13 +117,13 @@
       "id": "pdf-archive-smoke",
       "label": "Monthly PDF Archive Smoke",
       "path": "badges/pdf-archive-smoke.svg",
-      "sha256": "sha256:35484f6d10263bdd8acfd3e3196ab700ab849b403249f35adf8222f578f6f495",
+      "sha256": "sha256:f4231e8c073c238f7c0cb2530f830fa33406f2ac606016059f2fd6927274bfbd",
       "observation": {
-        "state": "fail",
+        "state": "pass",
         "run": {
-          "id": 46866737122,
+          "id": 48243063107,
           "sha": "aed11120c97fb8a9316db4d6bdfcb1ae561fa12d",
-          "updatedAt": "2026-12-02T11:01:25.000Z"
+          "updatedAt": "2026-12-09T06:23:13.000Z"
         }
       }
     },
@@ -131,13 +131,13 @@
       "id": "production-matrix-smoke",
       "label": "Monthly Production Matrix Smoke",
       "path": "badges/production-matrix-smoke.svg",
-      "sha256": "sha256:4d4eccd16fd6ae7b779f30a25fad152937f3a553b7f3dd74ad2362b5fda4c9de",
+      "sha256": "sha256:73713660b139f582e118e686c25cdd97bb9feb1cdbf4625b6e69d6e09dde84a3",
       "observation": {
-        "state": "fail",
+        "state": "pending",
         "run": {
-          "id": 46869547271,
+          "id": 48243424950,
           "sha": "aed11120c97fb8a9316db4d6bdfcb1ae561fa12d",
-          "updatedAt": "2026-12-02T11:18:05.000Z"
+          "updatedAt": "2026-12-09T06:24:00.000Z"
         }
       }
     },
@@ -145,7 +145,7 @@
       "id": "production-submit-contract-smoke",
       "label": "Production Submit Contract Smoke",
       "path": "badges/production-submit-contract-smoke.svg",
-      "sha256": "sha256:429687b942eb0b4a23f9916755b9d247ca434918ab4e03bd0e708f0de8129e16"
+      "sha256": "sha256:800b937cf122347d31df9275f06509139e1eb7906ab80d35fb34e28e2578a47a"
     },
     {
       "id": "security-evidence",
@@ -162,6 +162,6 @@
   ],
   "evidence": {
     "path": "evidence.md",
-    "sha256": "sha256:c2a4ffc9db8bd883ad465aed9e8f148624842d59ab7aabbd5a789d963afc4cee"
+    "sha256": "sha256:2d3db64a0bd75b4c965464ce61c8a00df53fe0fa0fc93f944e63bc2f5501b446"
   }
 }

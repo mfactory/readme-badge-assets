@@ -15,16 +15,16 @@ Result: **Pass**.
 
 ## Monthly PDF Archive Smoke
 
-Result: **Fail**.
+Result: **Pass**.
 
-- [Workflow run 46866737122](https://github.com/mfactory/mortgage-app/actions/runs/46866737122)
+- [Workflow run 48243063107](https://github.com/mfactory/mortgage-app/actions/runs/48243063107)
 - Tested commit: [aed11120c97fb8a9316db4d6bdfcb1ae561fa12d](https://github.com/mfactory/mortgage-app/commit/aed11120c97fb8a9316db4d6bdfcb1ae561fa12d)
-- Run updated at: 2026-12-02T11:01:25.000Z
+- Run updated at: 2026-12-09T06:23:13.000Z
 
 ## Monthly Production Matrix Smoke
 
-Result: **Fail**.
+Result: **Pending**.
 
-- [Workflow run 46869547271](https://github.com/mfactory/mortgage-app/actions/runs/46869547271)
+- [Workflow run 48243424950](https://github.com/mfactory/mortgage-app/actions/runs/48243424950)
 - Tested commit: [aed11120c97fb8a9316db4d6bdfcb1ae561fa12d](https://github.com/mfactory/mortgage-app/commit/aed11120c97fb8a9316db4d6bdfcb1ae561fa12d)
-- Run updated at: 2026-12-02T11:18:05.000Z
+- Run updated at: 2026-12-09T06:24:00.000Z
