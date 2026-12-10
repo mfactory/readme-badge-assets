@@ -31,7 +31,7 @@
       "id": "socket",
       "label": "Socket",
       "path": "badges/socket.svg",
-      "sha256": "sha256:181d1525abb74c5a5801dc45e1f6c26b945cb9f16ed18ff8abcdf4333d618708"
+      "sha256": "sha256:8ff71a8bd5301a003353891c46b54da7e341fc48db45ad82a697c5f052aa8cf5"
     },
     {
       "id": "gitleaks",
@@ -101,9 +101,9 @@
       "observation": {
         "state": "pass",
         "run": {
-          "id": 48488775920,
+          "id": 48546699741,
           "sha": "5fdc4563e5b8d562c003452f4f3b032187521a04",
-          "updatedAt": "2026-12-10T06:38:23.000Z"
+          "updatedAt": "2026-12-10T12:34:20.000Z"
         }
       }
     },
@@ -162,6 +162,6 @@
   ],
   "evidence": {
     "path": "evidence.md",
-    "sha256": "sha256:c6293e89aa66582be468dfb4342d41ce85989876b7e64297a286ff591ce959ad"
+    "sha256": "sha256:a74bfe8d5fb20ebfe6e35056dbb5d7362f115e0327bf4572fcc2a61d7c4840ed"
   }
 }
