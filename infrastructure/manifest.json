@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "mfactory/infrastructure",
-  "sourceSha": "8f709de28dcdfd5742e4f3f0ed93a9abd4efc97f",
+  "sourceSha": "f8a6746c7f44ddc75ce0a7cecf9065f29f9f5a76",
   "badges": [
     {
       "id": "coverage",
