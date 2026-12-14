@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "sourceRepository": "mfactory/mfactory-site",
-  "sourceSha": "9b9af56eb0f99e0f8f26abb930fae65c2c73f63d",
+  "sourceSha": "6a0fd5b6996cd52d8a69da263a9045f3349b5c92",
   "health": {
-    "generatedAt": "2026-12-14T20:37:46.445Z",
+    "generatedAt": "2026-12-14T20:50:57.140Z",
     "healthy": false,
     "checks": [
       {
