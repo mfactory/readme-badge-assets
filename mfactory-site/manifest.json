@@ -3,7 +3,7 @@
   "sourceRepository": "mfactory/mfactory-site",
   "sourceSha": "6a0fd5b6996cd52d8a69da263a9045f3349b5c92",
   "health": {
-    "generatedAt": "2026-12-22T07:12:43.925Z",
+    "generatedAt": "2026-12-22T09:47:59.428Z",
     "healthy": false,
     "checks": [
       {
