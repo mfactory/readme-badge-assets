@@ -7,7 +7,7 @@
       "id": "coverage",
       "label": "Coverage",
       "path": "badges/coverage.svg",
-      "sha256": "sha256:5cc6440fa877a53c94026ed015b0c3126b15f2d84d0d8c804254b62e0ea4ee26"
+      "sha256": "sha256:a83365b0b4e46111d42ec5b4a2447f255778131d2ed304e66c7b379458ef954c"
     },
     {
       "id": "github-code-quality",
@@ -101,9 +101,9 @@
       "observation": {
         "state": "fail",
         "run": {
-          "id": 51266192035,
+          "id": 51331663696,
           "sha": "5fdc4563e5b8d562c003452f4f3b032187521a04",
-          "updatedAt": "2026-12-23T06:29:51.000Z"
+          "updatedAt": "2026-12-23T12:26:14.000Z"
         }
       }
     },
@@ -162,6 +162,6 @@
   ],
   "evidence": {
     "path": "evidence.md",
-    "sha256": "sha256:048c3797e3c3e8461535f6d159f300cf86250909ad2dcbfee6cde7519d7f2290"
+    "sha256": "sha256:65247d8419817053567581867c028d233d9d9155b87c65cb4c27abaf31ff0706"
   }
 }
