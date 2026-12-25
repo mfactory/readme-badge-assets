@@ -101,9 +101,9 @@
       "observation": {
         "state": "fail",
         "run": {
-          "id": 51695191887,
+          "id": 51739773291,
           "sha": "5fdc4563e5b8d562c003452f4f3b032187521a04",
-          "updatedAt": "2026-12-25T00:37:47.000Z"
+          "updatedAt": "2026-12-25T06:29:58.000Z"
         }
       }
     },
@@ -157,11 +157,11 @@
       "id": "dependabot-updates",
       "label": "Dependabot Updates",
       "path": "badges/dependabot-updates.svg",
-      "sha256": "sha256:dfdba541367262719e83fff7fdaafdc9942f3cee1bd12e0d05850d174be12d52"
+      "sha256": "sha256:90dd2b716dc990467653cfd1b16f2f2648a5d15a6df943cdba95a49dab91fb0f"
     }
   ],
   "evidence": {
     "path": "evidence.md",
-    "sha256": "sha256:51cfaf80afe66d25d396de36f470b64762fa20856d6dd1335e8fc10ee5685cda"
+    "sha256": "sha256:43fcac8e15c582089bcb741e8d8a50061e265f2a72c0108922fa93ef37343aed"
   }
 }
