@@ -3,7 +3,7 @@
   "sourceRepository": "mfactory/mfactory-site",
   "sourceSha": "00b0a4123f80a16d8de47bfa4e831f954124cad1",
   "health": {
-    "generatedAt": "2026-12-29T18:50:37.396Z",
+    "generatedAt": "2026-12-30T09:47:45.449Z",
     "healthy": false,
     "checks": [
       {
@@ -20,7 +20,7 @@
       },
       {
         "id": "production-api-security-attestation",
-        "state": "stale"
+        "state": "pass"
       }
     ]
   },
@@ -101,7 +101,7 @@
       "id": "production-api-security-attestation",
       "label": "Production API Security Attestation",
       "path": "badges/production-api-security-attestation.svg",
-      "sha256": "sha256:09c8a9793fcc85d2c13d8144f5796886fd995cbebe2f7101f6837730e337b9ed"
+      "sha256": "sha256:2f8b00cb06bd7c67a0206d45203bba9058149b59e8d1a56fa272256f8eeb15f7"
     },
     {
       "id": "production-observability-smoke",
