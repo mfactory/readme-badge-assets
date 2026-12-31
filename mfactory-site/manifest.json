@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceRepository": "mfactory/mfactory-site",
-  "sourceSha": "6f1fce49166766cad9efc3520c7c5abf38857efe",
+  "sourceSha": "011950425129a344b645c4e19e1741d02c62e455",
   "health": {
-    "generatedAt": "2026-12-31T03:44:12.812Z",
-    "healthy": true,
+    "generatedAt": "2026-12-31T04:01:50.825Z",
+    "healthy": false,
     "checks": [
       {
         "id": "ci",
@@ -16,11 +16,11 @@
       },
       {
         "id": "cloudflare-security-controls",
-        "state": "pass"
+        "state": "pending"
       },
       {
         "id": "production-api-security-attestation",
-        "state": "pass"
+        "state": "pending"
       }
     ]
   },
@@ -71,7 +71,7 @@
       "id": "cloudflare-security-controls",
       "label": "Cloudflare Security Controls",
       "path": "badges/cloudflare-security-controls.svg",
-      "sha256": "sha256:202ef12582c11cd68e0be17d906339eda3f0de8cc9a18b076bdc496c99629bcd"
+      "sha256": "sha256:f3da2c3377739c153058839156405e3c533c2bef01ba845d789e5ec79b7790af"
     },
     {
       "id": "code-quality-scan",
@@ -101,7 +101,7 @@
       "id": "production-api-security-attestation",
       "label": "Production API Security Attestation",
       "path": "badges/production-api-security-attestation.svg",
-      "sha256": "sha256:2f8b00cb06bd7c67a0206d45203bba9058149b59e8d1a56fa272256f8eeb15f7"
+      "sha256": "sha256:97fdd42ee363c0e6cfa3c047d3517707369297a8d4810efba21481dedd4bb2e5"
     },
     {
       "id": "production-observability-smoke",
