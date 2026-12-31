@@ -3,12 +3,12 @@
   "sourceRepository": "mfactory/mfactory-site",
   "sourceSha": "769eca8949be4413872459880858f7f01e9d2610",
   "health": {
-    "generatedAt": "2026-12-31T02:31:49.132Z",
+    "generatedAt": "2026-12-31T02:37:55.251Z",
     "healthy": false,
     "checks": [
       {
         "id": "ci",
-        "state": "pending"
+        "state": "fail"
       },
       {
         "id": "dhi-canary",
@@ -65,7 +65,7 @@
       "id": "ci",
       "label": "CI",
       "path": "badges/ci.svg",
-      "sha256": "sha256:34d267618c1887ff39e8192dd9956e8485135a2377ab7dcb25aa52e4aae895aa"
+      "sha256": "sha256:ce32004c0d02dcdf2a22a838f1f8ac6cdcbc6b946a0fb75fbd55c8bfb8e6cab5"
     },
     {
       "id": "cloudflare-security-controls",
