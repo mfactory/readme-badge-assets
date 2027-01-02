@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "mfactory/infrastructure",
-  "sourceSha": "b5dc1086c4e3d7e8877e0361e99ad34c8d4f8481",
+  "sourceSha": "372532bd2a207ef63d5831a36a1aa03601594939",
   "badges": [
     {
       "id": "coverage",
       "label": "Coverage",
       "path": "badges/coverage.svg",
-      "sha256": "sha256:bb2de75106ac481943c2f2deb7441b2245083b9289839902ed99ab3fe43e3c8f"
+      "sha256": "sha256:cc1721b690a22fba39479cf40ae0f5c17d1eceec78ba72d00693c5ffc627dedd"
     },
     {
       "id": "github-code-quality",
@@ -67,7 +67,7 @@
       "id": "dependabot-updates",
       "label": "Dependabot Updates",
       "path": "badges/dependabot-updates.svg",
-      "sha256": "sha256:90dd2b716dc990467653cfd1b16f2f2648a5d15a6df943cdba95a49dab91fb0f"
+      "sha256": "sha256:dfdba541367262719e83fff7fdaafdc9942f3cee1bd12e0d05850d174be12d52"
     }
   ]
 }
